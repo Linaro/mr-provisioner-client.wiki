@@ -17,7 +17,7 @@ As such it supports most of the features of Mr Provisioner:
   - Powering on, off, rebooting to disk, bootloader shell or PXE (pending bug fix in Mr Provisioner).
 
 The client as of now supports one way of interfacing : directly via the command line.
-The man page can be found here : [INSERT MANPAGE LINK]
+The man page can be found [here](https://github.com/Linaro/mr-provisioner-client/wiki/Manpage-for-the-CLI)
 
 # Future
 
