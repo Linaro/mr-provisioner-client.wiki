@@ -6,6 +6,8 @@ There are _3_ basic parameters to give to mrp_client.py irrespective of the quer
 - --mrp-token [MRP_TOKEN]: the authentication token corresponding to your user account on this instance of MrP.
 - --verbose : a flag to pass, each occurence of the flag increasing the level of verbosity.
 
+**WARNING: Assume _everyhting_ is case-sensitive**
+
 ## Querying a Machine's network state
 To query a machine's interface state, one has to use the 'net' positional subcommand and then either query for the IP, the MAC or the netmask of the interface with the actions 'getip', 'getmac', 'getnetmask' respectively.
 The machine name is a required argument. The interface name defaults to eth1.
