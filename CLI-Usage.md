@@ -10,7 +10,7 @@ There are _3_ basic parameters to give to mrp_client.py irrespective of the quer
 
 ## Querying a Machine's network state
 To query a machine's interface state, one has to use the 'net' positional subcommand and then either query for the IP, the MAC or the netmask of the interface with the actions 'getip', 'getmac', 'getnetmask' respectively.
-The machine name is a required argument. The interface name defaults to eth1.
+The **machine name is a required argument**. The **interface** name **is a required argument** as well.
 
 ## Image Management
 To manage images on MrP (the ones your account has access to, beware of the public flag), you use the 'image' subcommand and then you can choose the action: 
