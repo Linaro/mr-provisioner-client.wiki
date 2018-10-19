@@ -14,6 +14,8 @@ action  | machine | initrd-desc | kernel-desc | preseed-name | kernel-opts | arc
 `provision` | name    | initrd | kernel | preseed | kernel-opts | arch | subarch |  |
 
 Notes:
+* The architecture types are created in Mr-Provisioner, ex: `Intel` | `AArch64`
+* The sub-architecture is the bootloaders' type, created in Mr-Provisioner, ex: `Grub`
 * The `netboot` option is ternary, ie, if not provided on update, the existing value remains.
 * The `initrd`, `kernel` and `preseed` names must exist in the provisioner. Use `image` and `preseed` controls to upload them.
 * `setparams` will overwrite the existing options on the machine. For temporary changes, use `getstate` to restore the original state later.
