@@ -18,3 +18,4 @@ Notes:
 * The `initrd`, `kernel` and `preseed` names must exist in the provisioner. Use `image` and `preseed` controls to upload them.
 * `setparams` will overwrite the existing options on the machine. For temporary changes, use `getstate` to restore the original state later.
 * `provisioning` will **not** overwrite the existing options but will provision with the provided options. This is preferred for provisioning, instead of `getstate`+ `pxeboot` + `setstate`. It also assumes `netboot` is True.
+* Mr-Provisioner's API mandates all fields for `setparams`, so the only current way to altering some (but not all) of them is to use `getparams` first, update, then `setparams`
