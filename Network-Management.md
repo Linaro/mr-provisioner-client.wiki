@@ -9,6 +9,10 @@ In addition to the base requirements (URL/token), these are the arguments for ea
 
  action  | machine | interface      |
 ---------|---------|----------------|
-getip   | machine name | name (ex. eth1)
-getmac  | machine name | name (ex. eth1)
-getmask | machine name | name (ex. eth1)
+`getip`   | machine name | ifname
+`getmac`  | machine name | ifname
+`getmask` | machine name | ifname
+
+Notes:
+* The machine name can contain spaces, but needs to be quoted, ex.: "My Machine"
+* The interface name is the one that is connected to the DHCP/provisioning network, ex. "eth1".
