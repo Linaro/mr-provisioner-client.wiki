@@ -10,7 +10,7 @@ In addition to the base requirements (URL/token), these are the arguments for ea
 action  | machine | initrd-desc | kernel-desc | preseed-name | kernel-opts | arch | subarch | netboot|
 -----------|---------|-------------|-------------|--------------|-------------|------|---------|--------|
 `getparams` | name    |   |   |    |   | | |  |
-`setparams` | name    | initrd | kernel | preseed | kernel-opts | arch | subarch | bool |
+`setparams` | name    | initrd | kernel | preseed | kernel-opts | arch | subarch | _bool_ |
 `provision` | name    | initrd | kernel | preseed | kernel-opts | arch | subarch |  |
 
 Notes:
