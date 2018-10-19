@@ -9,8 +9,12 @@ In addition to the base requirements (URL/token), these are the arguments for ea
 
 action  | machine | initrd-desc | kernel-desc | preseed-name | kernel-opts | arch | subarch | netboot|
 -----------|---------|-------------|-------------|--------------|-------------|------|---------|--------|
-getparams | name    |   |   |    |   | | |  |
-setparams | name    | initrd name | kernel name | preseed name | kernel-opts | arch | subarch | bool |
-provision | name    | initrd name | kernel name | preseed name | kernel-opts | arch | subarch |  |
+`getparams` | name    |   |   |    |   | | |  |
+`setparams` | name    | initrd | kernel | preseed | kernel-opts | arch | subarch | bool |
+`provision` | name    | initrd | kernel | preseed | kernel-opts | arch | subarch |  |
 
-**_NOTE: If netboot flag is not supplied, its current state in MrP will be used_**
+Notes:
+* The `netboot` option is ternary, ie, if not provided on update, the existing value remains.
+* The `initrd`, `kernel` and `preseed` names must exist in the provisioner. Use `image` and `preseed` controls to upload them.
+* `setparams` will overwrite the existing options on the machine. For temporary changes, use `getstate` to restore the original state later.
+* `provisioning` will **not** overwrite the existing options but will provision with the provided options. This is preferred for provisioning, instead of `getstate`+ `pxeboot` + `setstate`. It also assumes `netboot` is True.
