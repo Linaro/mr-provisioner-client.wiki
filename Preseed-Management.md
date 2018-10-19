@@ -8,5 +8,11 @@ In addition to the base requirements (URL/token), these are the arguments for ea
 
 action  | type               | preseed-name | preseed-path |_description_          | _public_ | _knowngood_ 
 ---------|--------------------------|-------------|---------------|--------|-----------|----------------------------------
-check   | preseed (Debian) / kickstart (CentOS) | name        |               |        |           |
-upload  | preseed (Debian) / kickstart (CentOS) | name      | local path to upload   | description | _bool_   | _bool_      |
+check   | type | name        |               |        |           |
+upload  | type | name      | local path to upload   | description | _bool_   | _bool_      |
+
+Notes:
+* The preseed types are: `preseed` | `kickstart`
+* The path is relative to the first python file called, here mrp_client.py (absolute paths are highly recommended)
+* The capitalisation of all fields is **important**
+* The boolean here is **not** ternary. If used, sets true, if not, remains false
