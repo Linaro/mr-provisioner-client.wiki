@@ -1,12 +1,14 @@
 ## Base
 mrp_client.py is the CLI's point of entry in the client.
 There are _3_ basic parameters to give to mrp_client.py irrespective of the query, which are:
-- --mrp-url [MRP_URL]: the URL (including eventual port number) of the server (e.g. 'http://mr-provisioner:8080')
-- --mrp-token [MRP_TOKEN]: the authentication token corresponding to your user account on this instance of MrP.
-- --verbose : a flag to pass, each occurence of the flag increasing the level of verbosity.
+- **mrp-url**: the URL (including eventual port number) of the server (e.g. 'http://mr-provisioner:8080')
+- **mrp-token**: the authentication token corresponding to your user account on this instance of MrP.
+- **verbose**: each occurrence of the flag increasing the level of verbosity.
 
 ### Important Notes
 
+* The token you use must have the required permissions
+  * User tokens cannot see the machines they're not associated with, for example
 * The **capitalisation** of some fields is important
 * Some arguments with a bool type (--flag or --flag=True) are _ternary_:
   * No flag: no change
