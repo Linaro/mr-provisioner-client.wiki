@@ -6,7 +6,7 @@ The command is `preseed` and the available actions are:
 
 In addition to the base requirements (URL/token), these are the arguments for each of the network control's actions:
 
-action  | type               | preseed-name | preseed-path |_description_          | _public_ | _knowngood_ 
+action  | type               | preseed-name | preseed-path | description          | public | knowngood 
 ---------|--------------------------|-------------|---------------|--------|-----------|----------------------------------
 check   | type | name        |               |        |           |
 upload  | type | name      | local path to upload   | description | _bool_   | _bool_      |
