@@ -14,6 +14,7 @@ action  | image-type | description | arch          | public | knowngood | image-
 Notes:
 * The image types are: `Kernel` | `Initrd` | `bootloader`
 * The architecture types are created in Mr-Provisioner, ex: `Intel` | `AArch64`
+* The path is relative to the first python file called, here mrp_client.py (absolute paths are highly recommended)
 * The capitalisation of both fields are **important**
 * The boolean here is **not** ternary. If used, sets true, if not, remains false
 * Arguments in _italics_ are possible but not mandatory
