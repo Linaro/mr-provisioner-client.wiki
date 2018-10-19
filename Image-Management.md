@@ -9,11 +9,12 @@ In addition to the base requirements (URL/token), these are the arguments for ea
 action  | image-type | description | arch          | public | knowngood | image-path
 ---------|-----------|-------------|---------------|--------|-----------|----------------------------------
 `check`   | type | name        |    |        |           |
-`upload`  | type | name        | arch-name | bool   | bool      | local path to upload
+`upload`  | type | name        | arch-name | _bool_   | _bool_      | local path to upload
 
 Notes:
 * The image types are: `Kernel` | `Initrd` | `bootloader`
 * The architecture types are: `Intel` | `AArch64`
 * The capitalisation of both fields are **important**
 * The boolean here is **not** ternary. If used, sets true, if not, remains false
+* Arguments in _italics_ are possible but not mandatory
 
