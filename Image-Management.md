@@ -6,10 +6,10 @@ The command is `image` and the available actions are:
 
 In addition to the base requirements (URL/token), these are the arguments for each of the network control's actions:
 
-Command | action  | image-type               | description | arch          | public | knowngood | image-path
---------|---------|--------------------------|-------------|---------------|--------|-----------|----------------------------------
-image   | check   | Kernel/Initrd/bootloader | name        |               |        |           |
-.       | upload  | Kernel/Initrd/bootloader | name        | Intel/AArch64 | bool   | bool      | local path of the file to upload
+action  | image-type               | description | arch          | public | knowngood | image-path
+---------|--------------------------|-------------|---------------|--------|-----------|----------------------------------
+check   | Kernel/Initrd/bootloader | name        |               |        |           |
+upload  | Kernel/Initrd/bootloader | name        | Intel/AArch64 | bool   | bool      | local path to upload
 
 Notes:
 * The capitalisation of image-type and arch are **important**
